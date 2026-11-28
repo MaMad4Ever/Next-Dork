@@ -15,6 +15,7 @@ Next Dork designed to help security researchers and penetration testers automate
 ## Alternative tools google dorks
 - [DorkSearch](https://dorksearch.com/)
 - [verylazytech](https://verylazytech.github.io/)
+[TakSec](https://taksec.github.io/google-dorks-bug-bounty/)
 - [Lopseg](https://lopseg.com.br/google-dork)
 - [Maarouf](https://dorker.maarouf.io/)
 - [Dork King](https://dorkking.blindf.com/)
